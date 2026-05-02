@@ -1,8 +1,8 @@
 {
-  "slug": "money-habits-01",
-  "caption": "3 money habits that quietly changed my life 💸",
-  "hashtags": ["#moneytips", "#personalfinance", "#selfimprovement"],
-  "defaultImageQuery": "moody money lifestyle",
+  "slug": "ai-agent-harness-01",
+  "caption": "The best AI coding agent is not the one with the best model. It is the one with the best harness.",
+  "hashtags": ["#AI", "#AICodingAgent", "#TikTokTech"],
+  "defaultImageQuery": "cinematic AI engineering workspace",
   "video": {
     "enabled": true,
     "secondsPerSlide": 3,
@@ -11,116 +11,125 @@
     "fade": 0.35
   },
   "audio": {
-    "path": "./audio/lofi-bed.mp3",
+    "path": "./audio/bed.mp3",
     "volume": 0.2
   },
   "slides": [
     {
-      "imageQuery": "luxury wallet desk",
-      "overlay": 118,
+      "imagePath": "./images/gpt-image-2-slide-01.png",
+      "overlay": 96,
       "text": [
         {
-          "text": "3 money habits",
-          "size": 96,
+          "text": "The best AI coding agent",
+          "size": 86,
           "bold": true,
-          "y": 790,
-          "maxWidth": 900
-        },
-        {
-          "text": "that quietly changed my life",
-          "size": 70,
-          "y": 930,
-          "maxWidth": 920
-        }
-      ]
-    },
-    {
-      "imageQuery": "minimal budgeting workspace",
-      "text": [
-        {
-          "text": "I stopped spending first.",
-          "size": 78,
-          "bold": true,
-          "y": 860,
-          "maxWidth": 880
-        },
-        {
-          "text": "Saving became automatic after payday.",
-          "size": 54,
-          "y": 1010,
-          "maxWidth": 860
-        }
-      ]
-    },
-    {
-      "imageQuery": "cash savings aesthetic",
-      "text": [
-        {
-          "text": "Habit 1: pay yourself first",
-          "size": 70,
-          "bold": true,
-          "y": 860,
+          "y": 700,
           "maxWidth": 920
         },
         {
-          "text": "Move the money before life gets a vote.",
-          "size": 50,
-          "y": 1010,
-          "maxWidth": 860
-        }
-      ]
-    },
-    {
-      "imageQuery": "credit card cancel minimal",
-      "text": [
-        {
-          "text": "Habit 2: kill silent subscriptions",
-          "size": 66,
+          "text": "is NOT the one with the best model",
+          "size": 62,
           "bold": true,
-          "y": 860,
-          "maxWidth": 920
-        },
-        {
-          "text": "Recurring charges love being ignored.",
-          "size": 50,
-          "y": 1010,
-          "maxWidth": 860
+          "y": 920,
+          "maxWidth": 900,
+          "color": "#FDE68A"
         }
       ]
     },
     {
-      "imageQuery": "quiet morning no spend",
+      "imagePath": "./images/gpt-image-2-slide-02.png",
+      "overlay": 96,
       "text": [
         {
-          "text": "Habit 3: set one no-spend day",
+          "text": "More freedom beats more guardrails",
           "size": 68,
           "bold": true,
           "y": 860,
-          "maxWidth": 920
+          "maxWidth": 860
         },
         {
-          "text": "A tiny rule beats vague guilt every time.",
+          "text": "Great models win when they can explore context.",
           "size": 50,
-          "y": 1010,
-          "maxWidth": 860
+          "y": 1070,
+          "maxWidth": 840
         }
       ]
     },
     {
-      "imageQuery": "save post phone aesthetic",
+      "imagePath": "./images/gpt-image-2-slide-03.png",
+      "overlay": 98,
       "text": [
         {
-          "text": "Save this for later",
-          "size": 84,
+          "text": "Track keep rate",
+          "size": 76,
           "bold": true,
-          "y": 850,
+          "y": 860,
+          "maxWidth": 840
+        },
+        {
+          "text": "If the code does not survive, the benchmark did not matter.",
+          "size": 50,
+          "y": 1080,
+          "maxWidth": 850
+        }
+      ]
+    },
+    {
+      "imagePath": "./images/gpt-image-2-slide-04.png",
+      "overlay": 98,
+      "text": [
+        {
+          "text": "Context rot kills sessions",
+          "size": 70,
+          "bold": true,
+          "y": 860,
+          "maxWidth": 860
+        },
+        {
+          "text": "Bad tool errors linger and poison everything after.",
+          "size": 50,
+          "y": 1080,
+          "maxWidth": 850
+        }
+      ]
+    },
+    {
+      "imagePath": "./images/gpt-image-2-slide-05.png",
+      "overlay": 94,
+      "text": [
+        {
+          "text": "The future is multi-agent orchestration",
+          "size": 66,
+          "bold": true,
+          "y": 860,
           "maxWidth": 900
         },
         {
-          "text": "Follow for more money systems",
-          "size": 56,
+          "text": "The harness becomes the glue and the moat.",
+          "size": 50,
+          "y": 1080,
+          "maxWidth": 840
+        }
+      ]
+    },
+    {
+      "imagePath": "./images/gpt-image-2-slide-06.png",
+      "overlay": 96,
+      "text": [
+        {
+          "text": "Visit",
+          "size": 88,
+          "bold": true,
+          "y": 760,
+          "maxWidth": 860
+        },
+        {
+          "text": "Clawlite.ai",
+          "size": 86,
+          "bold": true,
           "y": 980,
-          "maxWidth": 900
+          "maxWidth": 820,
+          "color": "#FDE68A"
         }
       ]
     }

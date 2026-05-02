@@ -23,6 +23,15 @@ Use this path for TikTok or Shorts posts where voice timing must match the slide
 
 This workflow is better than fixed `secondsPerSlide` when the post is voice-led or CTA-sensitive.
 
+### Preferred stack for this workspace
+
+- Images: GPT Image 2 via `image_generate`
+- Voice: ElevenLabs
+- Voice direction: male + professional by default; add more character and emotion when requested
+- CTA: final slide and final spoken line should match; current preferred short CTA is `Visit Clawlite.ai`
+
+Do not ship flat placeholder gradients as the final visual pass when GPT Image 2 generation is available.
+
 ## Recommended slide structure
 
 Fixed-time slideshow:
@@ -33,6 +42,7 @@ Fixed-time slideshow:
 - Slide 5: point 3
 - Slide 6: CTA
 
+Hook rule: the first 3 seconds should usually deliver a contrarian claim, sharp curiosity gap, or direct payoff promise.
 Voice-led synced short:
 - Slide 1: hook
 - Slide 2 to 3: simple definition
@@ -49,6 +59,7 @@ Prefer:
 - high contrast backgrounds
 - minimal existing text in the image
 - one clear subject per slide
+- GPT Image 2 scenes with a realistic or cinematic product/tech aesthetic for production TikTok slideshows
 
 Avoid:
 - busy collages
@@ -85,13 +96,6 @@ Resolve image queries first:
 python3 ~/.openclaw/skills/slideshow-video/scripts/resolve_images.py project.json --output build/resolved-project.json
 ```
 
-Resolve image queries with GPT Image 2 instead of stock-image search:
-
-```bash
-python3 ~/.openclaw/skills/slideshow-video/scripts/resolve_images.py project.json --source openai --image-size 1024x1536 --output build/resolved-project.json
-python3 ~/.openclaw/skills/slideshow-video/scripts/resolve_images.py project.json --source kie --image-size 1024x1536 --output build/resolved-project.json
-```
-
 Generate slides only:
 
 ```bash
@@ -114,13 +118,6 @@ Run the full pipeline for one project:
 
 ```bash
 python3 ~/.openclaw/skills/slideshow-video/scripts/run_pipeline.py project.json --output-root build --overwrite
-```
-
-Run the full pipeline while generating slide art with GPT Image 2:
-
-```bash
-python3 ~/.openclaw/skills/slideshow-video/scripts/run_pipeline.py project.json --image-source openai --image-size 1024x1536 --output-root build --overwrite
-python3 ~/.openclaw/skills/slideshow-video/scripts/run_pipeline.py project.json --image-source kie --image-size 1024x1536 --output-root build --overwrite
 ```
 
 Run a directory in batch:
@@ -149,8 +146,9 @@ Batch mode prints a JSON report with per-project status (`ok`/`failed`).
 ## Practical caveats
 
 - Query-based image sourcing is convenience-first, not brand-safe by default. Review image choices before posting.
-- GPT-generated images are better for style control, but still review text rendering, logos, and brand consistency before publishing.
 - Treat Pinterest, TikTok, and third-party hosted images as potential copyright risk. Validate licensing before commercial scale use.
 - Do not rely on automation myths for account safety. Draft-based posting may reduce operational risk, but it is not a guarantee.
 - Measure hooks and layouts with actual retention data. The production pipeline is only half the game.
 - If sync still feels off, shorten the line, regenerate just that line audio, and re-export. Do not keep stretching the caption text to match the voice.
+- If a user asks for “more human” or “more emotional” delivery, adjust the ElevenLabs voice settings and rewrite the spoken lines; do not just keep the same flat script with a different voice.
+- If the user changes the CTA late, update both the last slide text and the last narration line so the end state stays consistent.
